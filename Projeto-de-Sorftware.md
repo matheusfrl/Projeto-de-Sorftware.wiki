@@ -2,6 +2,7 @@ Descreva a demanda de desenvolvimento de software que seu grupo pretende refleti
 
 1. O problema ou oportunidade percebida;
 
+
 2. A razão ou justificativa para esta demanda;
 3. A descrição sucinta do produto de software que será produzido;
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
