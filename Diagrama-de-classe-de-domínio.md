@@ -1,1 +1,2 @@
-![diagrama de classe de dominio](https://user-images.githubusercontent.com/126527965/227811828-5ce345f9-1bb2-4cb4-b10a-a6ece9eb6e46.png)
+
+![diagrama](https://user-images.githubusercontent.com/126527965/227812331-edd7be53-0cc9-487b-accb-02ee9317748f.png)
