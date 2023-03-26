@@ -1,1 +1,1 @@
-Welcome to the Projeto-de-Sorftware wiki!
+Welcome to the Projeto-de-Software wiki!
